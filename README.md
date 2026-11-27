@@ -1,37 +1,37 @@
-# unit-test-skill
+﻿# unit-test-skill
 
-Uma skill (instrução em Markdown) que ensina qualquer IA a escrever testes unitários de qualidade, em qualquer linguagem.
+Uma skill (instruÃ§Ã£o em Markdown) que ensina qualquer IA a escrever testes unitÃ¡rios de qualidade, em qualquer linguagem.
 
-> Status: a skill (`SKILL.md`) ainda está em discussão. Este repositório já traz os códigos de exemplo para testá-la.
+> Status: a skill (`SKILL.md`) ainda estÃ¡ em discussÃ£o. Este repositÃ³rio jÃ¡ traz os cÃ³digos de exemplo para testÃ¡-la.
 
 ## Estrutura
 
 ```
 SKILL.md                      # a skill (em breve)
 examples/
-  python/pricing.py           # função pura: cupom, frete, arredondamento
-  javascript/cpf.js           # função pura com muitas bordas
-  javascript/subscription.js  # serviço com dependências (repo, relógio, e-mail)
+  python/pricing.py           # funÃ§Ã£o pura: cupom, frete, arredondamento
+  javascript/cpf.js           # funÃ§Ã£o pura com muitas bordas
+  javascript/subscription.js  # serviÃ§o com dependÃªncias (repo, relÃ³gio, e-mail)
 ```
 
-Os exemplos não têm testes de propósito. Peça para a IA gerar os testes usando a skill e compare o resultado.
+Os exemplos nÃ£o tÃªm testes de propÃ³sito. PeÃ§a para a IA gerar os testes usando a skill e compare o resultado.
 
 ## Como usar
 
-A skill é um único arquivo Markdown. Qualquer IA que aceite instruções em texto consegue usá-la.
+A skill Ã© um Ãºnico arquivo Markdown. Qualquer IA que aceite instruÃ§Ãµes em texto consegue usÃ¡-la.
 
 ### Claude Code
 
 ```bash
 mkdir -p ~/.claude/skills/unit-tests
-curl -o ~/.claude/skills/unit-tests/SKILL.md https://raw.githubusercontent.com/<usuario>/unit-test-skill/main/SKILL.md
+curl -o ~/.claude/skills/unit-tests/SKILL.md https://raw.githubusercontent.com/BrunoLopes2160/unit-test-skill/main/SKILL.md
 ```
 
-Depois peça: `escreva testes unitários para examples/python/pricing.py`.
+Depois peÃ§a: `escreva testes unitÃ¡rios para examples/python/pricing.py`.
 
 ### Cursor, Copilot, Codex, Gemini CLI
 
-Copie o conteúdo de `SKILL.md` para o arquivo de instruções da ferramenta, na raiz do seu projeto:
+Copie o conteÃºdo de `SKILL.md` para o arquivo de instruÃ§Ãµes da ferramenta, na raiz do seu projeto:
 
 | Ferramenta     | Arquivo                               |
 |----------------|---------------------------------------|
@@ -50,13 +50,13 @@ aider --model ollama_chat/qwen2.5-coder:14b --read SKILL.md examples/python/pric
 
 Com [Continue](https://continue.dev) no VS Code: adicione `SKILL.md` como regra (`.continue/rules/`) e use o modelo local.
 
-Com Open WebUI ou LM Studio: cole o conteúdo de `SKILL.md` no *system prompt*.
+Com Open WebUI ou LM Studio: cole o conteÃºdo de `SKILL.md` no *system prompt*.
 
-Modelos pequenos (até 8B) seguem instruções longas com dificuldade. Prefira 14B ou mais para código.
+Modelos pequenos (atÃ© 8B) seguem instruÃ§Ãµes longas com dificuldade. Prefira 14B ou mais para cÃ³digo.
 
 ### ChatGPT, Claude.ai, Gemini (web)
 
-Cole `SKILL.md` no início da conversa (ou em instruções do projeto/GPT) e depois cole o código a testar.
+Cole `SKILL.md` no inÃ­cio da conversa (ou em instruÃ§Ãµes do projeto/GPT) e depois cole o cÃ³digo a testar.
 
 ## Rodando os testes gerados
 
@@ -64,6 +64,6 @@ Cole `SKILL.md` no início da conversa (ou em instruções do projeto/GPT) e dep
 # Python
 pip install pytest && pytest
 
-# JavaScript (Node 18+, sem dependências)
+# JavaScript (Node 18+, sem dependÃªncias)
 node --test
 ```
