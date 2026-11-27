@@ -2,12 +2,20 @@
 
 Uma skill (instrução em Markdown) que ensina qualquer IA a escrever testes unitários de qualidade, em qualquer linguagem.
 
-> Status: a skill (`SKILL.md`) ainda está em discussão. Este repositório já traz os códigos de exemplo para testá-la.
+## Como ela trabalha
+
+1. Lê o código e usa o framework de testes que o projeto já tem.
+2. Lista os casos de teste numa tabela (classes de equivalência, valores-limite, erros, datas).
+3. **Pergunta as decisões de negócio** que o código não deixa claras, com exemplos e consequências. Ela não chuta o resultado esperado.
+4. Espera seu "ok". Escreva "direto" para pular essa parada.
+5. Escreve, roda e revisa os testes ("este teste falharia se o código tivesse um bug aqui?").
+
+O passo 3 é o papel do profissional de qualidade: testar não é só confirmar o que o código faz, é descobrir o que ele deveria fazer.
 
 ## Estrutura
 
 ```
-SKILL.md                      # a skill (em breve)
+SKILL.md                      # a skill
 examples/
   python/pricing.py           # função pura: cupom, frete, arredondamento
   javascript/cpf.js           # função pura com muitas bordas
